@@ -1,4 +1,5 @@
 import Box from '../../components/elements/Box'
+import Button from '../../components/elements/Button'
 import { openingHours } from '../../data/openingHours'
 
 function ContactPage() {
@@ -18,6 +19,7 @@ function ContactPage() {
             Ta kontakt for timebestilling eller spørsmål. Vi svarer raskt og
             finner riktig behandling for deg.
           </p>
+          <Button href="/bestill-time">Bestill time</Button>
         </div>
         <div className="mt-6 grid gap-5 md:grid-cols-2 md:items-stretch">
           <div className="grid gap-5 md:grid-rows-2">

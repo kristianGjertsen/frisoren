@@ -1,5 +1,6 @@
 import AboutUs from './pages/aboutUs/AboutUs'
 import ContactPage from './pages/contact/ContactPage'
+import BookingPage from './pages/booking/BookingPage'
 import HomePage from './pages/homePage/HomePage'
 import Footer from './components/pageSections/Footer'
 import Header from './components/pageSections/Header'
@@ -9,6 +10,7 @@ const routes = {
   '/': HomePage,
   '/om-oss': AboutUs,
   '/kontakt': ContactPage,
+  '/bestill-time': BookingPage,
 }
 
 //404-page

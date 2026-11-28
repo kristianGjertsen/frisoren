@@ -28,7 +28,7 @@ function HomePage() {
                                 </p>
                             </div>
                             <div className="flex flex-wrap gap-3">
-                                <Button href="/kontakt">
+                                <Button href="/bestill-time">
                                     Bestill time
                                 </Button>
                             </div>

@@ -43,7 +43,9 @@ function Header() {
       >
         <div className="flex flex-col gap-1">
           <h1 className="font-secondary text-[clamp(1.6rem,2.6vw,2.2rem)] tracking-[0.06em]">
-            Frisør'n
+            <a href="/" aria-label="Frisør'n – til forsiden">
+              Frisør'n
+            </a>
           </h1>
           <span className="text-xs uppercase tracking-[0.25em] text-muted">
             Dybdahls veg 3-5
@@ -65,7 +67,7 @@ function Header() {
         </nav >
         <div className="flex items-center gap-3 shrink-0">
           <Button
-            href="/kontakt"
+            href="/bestill-time"
             className="shrink-0 px-4 py-2 text-sm sm:px-6 sm:py-2.5 sm:text-base"
           >
             Bestill time
